@@ -1,1 +1,17 @@
-Welcome to the docker-stacks wiki!
+# Jupyter Docker Stacks build manifests
+
+Welcome!
+Please see [the documentation](https://jupyter-docker-stacks.readthedocs.io/en/latest/) for help with
+using, contributing to, and maintaining the Jupyter Docker stacks images.
+
+## Build History
+
+This is an auto-generated index of information from the build system.
+In this index, you can find image tags, links to commits, and build manifests that describe the image.
+All the builds are grouped by month.
+
+Note: we only store the last 4500 manifest files because of GitHub limits.
+That's why old manifest files might not be available. If you want to clone this repo and access the Git history, use the following command: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
+
+| Month                  |
+| ---------------------- |
